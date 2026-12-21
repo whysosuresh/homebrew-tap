@@ -1,8 +1,8 @@
 # Written by github.com/whysosuresh/capsjump's release workflow from
 # packaging/capsjump.rb.in on every release. Edit the template there, not this file.
 cask "capsjump" do
-  version "0.9.11"
-  sha256 "e34a8933fd13085830baf46cc7bf96802a14cce9cb2849d72d998e6e6429f238"
+  version "0.9.12"
+  sha256 "6e3e9c77c86013d268288f3ee2096a5dc2c6f71de288ac552041fdaadb36dfa3"
 
   url "https://github.com/whysosuresh/capsjump/releases/download/v#{version}/CapsJump-#{version}.zip"
   name "CapsJump"
